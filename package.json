@@ -72,10 +72,10 @@
     "minimist": "^1.2.8",
     "neostandard": "^0.14.2",
     "prettier": "^3.10.3",
-    "sass": "^2.2.0",
+    "sass": "^2.3.0",
     "vinyl-buffer": "^1.0.1",
     "vinyl-source-stream": "^2.0.0",
-    "vite": "^8.4.5",
+    "vite": "^8.4.6",
     "vitest": "^5.1.2"
   }
 }
